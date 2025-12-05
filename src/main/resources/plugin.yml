@@ -1,0 +1,21 @@
+name: OnDuty-Plugin
+version: '1.0-SNAPSHOT'
+main: com.kill3rbyte.onDutyPlugin.OnDutyPlugin
+api-version: '1.21'
+author: Kill3rbyte
+
+permissions:
+  onduty:
+    description: "Permission to access onduty command"
+    default: false
+    children:
+      onduty.other: true
+      onduty.self: true
+      onduty.online: false
+
+commands:
+  onduty:
+    description: "This is a command"
+    usage: "/command <on|off> <player(optional)>"
+    permission: onduty
+    permission-message: "You do not have permission to use this command"
