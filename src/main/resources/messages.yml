@@ -1,0 +1,43 @@
+# Message configuration for the OnDuty plugin.
+
+# You can use standard Minecraft color codes (&a, &b, etc.).
+# Placeholders like %player% will be replaced by the plugin.
+
+# Command feedback
+prefix: "&b[Duty] &r"
+on-duty-success: "&aYou are now on duty."
+off-duty-success: "&cYou are no longer on duty."
+already-on-duty: "&eYou are already on duty."
+already-off-duty: "&eYou are already off duty."
+
+# Feedback for targeting other players
+other-on-duty-success: "&7You have put &b%player% &7on duty."
+other-off-duty-success: "&7You have taken &b%player% &7off duty."
+other-already-on-duty: "&e%player% is already on duty."
+other-already-off-duty: "&e%player% is already off duty."
+
+# Notifications for the target player
+notify-on-duty: "&7You have been put on duty by &b%player%&7."
+notify-off-duty: "&7You have been taken off duty by &b%player%&7."
+
+# Broadcast messages
+broadcast-on-duty: "&b%player% &ais now on duty."
+broadcast-off-duty: "&b%player% &cis now off duty."
+
+# Error messages
+player-not-online: "&cPlayer '&e%player%&c' is not online."
+must-be-player: "&cThis command can only be run by a player."
+wrong-usage: "&cInvalid usage. Type &e/duty &cfor help."
+no-permission: "&cYou do not have permission to perform this command."
+
+# System messages
+reload-success: "&aOnDuty configuration has been reloaded."
+
+# Multi-line help message for the /duty command
+cmd-usage:
+  - "&6&m-------------&r &b&lOnDuty Help &r &6&m-------------"
+  - "&e/duty &7- Shows this help message."
+  - "&e/duty <on|off> &7- Sets your own duty status."
+  - "&e/duty <on|off> <player> &7- Sets another player's duty status."
+  - "&e/duty reload &7- Reloads the plugin configuration."
+  - "&6&m----------------------------------------------------"

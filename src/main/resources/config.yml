@@ -1,0 +1,6 @@
+# The name of the group that on-duty players will be added to.
+# change to none if no group will be added when duty executed
+group: "none"
+
+# Broadcast when a player's duty status changes.
+broadcast: true

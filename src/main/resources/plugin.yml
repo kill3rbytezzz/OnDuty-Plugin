@@ -5,17 +5,17 @@ api-version: '1.21'
 author: Kill3rbyte
 
 permissions:
-  onduty:
+  duty:
     description: "Permission to access onduty command"
-    default: false
+    default: op
     children:
-      onduty.other: true
-      onduty.self: true
-      onduty.online: false
+      duty.other: true
+      duty.self: true
+      duty.reload: true
 
 commands:
-  onduty:
-    description: "This is a command"
-    usage: "/command <on|off> <player(optional)>"
-    permission: onduty
+  duty:
+    description: "This is an on duty command"
+#    usage: "[DutyPlugin] Command usage is /onduty <on|off> <player(optional)>"
+    permission: duty
     permission-message: "You do not have permission to use this command"
