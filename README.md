@@ -32,7 +32,8 @@ broadcast: true
 ## Messages
 Messages is fully customizable, change it as you need on messages.yml
 
-
+## Dependency
+Required vault and perms plugin (Luckperms, PermissionEx, etc) for group to work
 
 ## Feedback
 
